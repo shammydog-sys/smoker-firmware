@@ -1,0 +1,24 @@
+{
+  "name": "Smoker Controller",
+  "version": "poc4a",
+  "home_assistant_domain": "esphome",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "ota": {
+        "path": "firmware/smoker-controller-poc4a-generic.ota.bin",
+        "md5": "9002021c3129a72f97a9a8d15897ce60",
+        "sha256": "535c396ec7dad73af4f5dae70b71db025b749bd04381264e64f71a3085848759",
+        "summary": "POC4a: remote firmware update, Improv Bluetooth Wi-Fi setup, Wi-Fi resets (POC3e behavior kept).",
+        "release_url": "https://shammydog-sys.github.io/smoker-firmware/"
+      },
+      "parts": [
+        {
+          "path": "firmware/smoker-controller-poc4a-generic.factory.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
