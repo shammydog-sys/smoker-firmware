@@ -7,6 +7,14 @@
       "sha256": "39f16aebe8144af561f4e51f50d9b6061232880fecdce65da5b716cce459df4b",
       "size": 1468475,
       "added": "2026-12-07"
+    },
+    {
+      "id": "intro-cow-kewl",
+      "title": "Cow Kewl",
+      "url": "intros/intro-cow-kewl.mp4",
+      "sha256": "6297325100d6691a4c4a22730062c055cb8fc634e3eb5f359163584231686599",
+      "size": 1466567,
+      "added": "2026-12-07"
     }
   ]
 }
