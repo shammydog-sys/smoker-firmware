@@ -1,0 +1,16 @@
+{
+  "releases": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-09",
+      "notes": [
+        "Cook history in the cloud: the board keeps a 30-second log of each cook and uploads it, so History and the charts fill in even when your phone was away or asleep.",
+        "The app can fill gaps in the Pit chart straight from the board after it reconnects, even with no internet.",
+        "The board pairs with your phone automatically on your home Wi-Fi; nothing to type.",
+        "Firmware installs wait for any cloud upload to finish, so only one download runs at a time.",
+        "Version numbers switch to 0.1.0 style (major.minor.patch).",
+        "Connects straight to the probe when it can, using the MEATER+ charger only as a fallback, and finds the probe again on its own if the link drops."
+      ]
+    }
+  ]
+}

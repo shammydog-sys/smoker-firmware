@@ -1,21 +1,21 @@
 {
   "name": "Smoker Controller",
-  "version": "poc4b",
+  "version": "0.1.0",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32",
       "ota": {
-        "path": "firmware/smoker-controller-poc4b-generic.ota.bin",
-        "md5": "6735e9835ba475d15aef567114c6d43a",
-        "sha256": "b769c06896fab9a0a61481dc7fe7894bf2618bd1bb72d062539b4e1ada93f8b4",
-        "summary": "POC4b-diag: POC4a plus diagnostics (uptime, free heap, min free heap, largest free block, last reset reason).",
+        "path": "firmware/smoker-controller-0.1.0-generic.ota.bin",
+        "md5": "2a5a93f652fc86e7198842cef2e2c506",
+        "sha256": "8512636954b9c1b5e51b05faabd696736208db9b3a017397c52607a786fb3cc7",
+        "summary": "0.1.0: Cook history in the cloud: the board keeps a 30-second log of each cook and uploads it, so History and the charts fill in even when your phone was away or asleep.",
         "release_url": "https://shammydog-sys.github.io/smoker-firmware/"
       },
       "parts": [
         {
-          "path": "firmware/smoker-controller-poc4b-generic.factory.bin",
+          "path": "firmware/smoker-controller-0.1.0-generic.factory.bin",
           "offset": 0
         }
       ]
