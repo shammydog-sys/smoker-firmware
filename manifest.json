@@ -1,21 +1,21 @@
 {
   "name": "Smoker Controller",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32",
       "ota": {
-        "path": "firmware/smoker-controller-0.2.2-generic.ota.bin",
-        "md5": "48c922b2225aa608023adebbf2bbb4ef",
-        "sha256": "a2ae82c4622d65fbf601b519c7b0f59b0a63681cb1fba85172711ab452dd0788",
-        "summary": "0.2.2: Fixed the startup firmware check failing on 0.2.1: updates are now downloaded from the smoker relay, using the same lightweight security certificate as the cloud connection, so the check fits in the board's memory.",
+        "path": "firmware/smoker-controller-0.2.3-generic.ota.bin",
+        "md5": "a275a77e6147548f167fe3b2f56e1975",
+        "sha256": "53ea43a431dea955c2625ce8f387185ef76257a2af97b034c30363cb1da522b5",
+        "summary": "0.2.3: The firmware check now runs over the board's existing cloud connection instead of opening a second secure connection, which roughly halves the memory a check needs.",
         "release_url": "https://shammydog-sys.github.io/smoker-firmware/"
       },
       "parts": [
         {
-          "path": "firmware/smoker-controller-0.2.2-generic.factory.bin",
+          "path": "firmware/smoker-controller-0.2.3-generic.factory.bin",
           "offset": 0
         }
       ]

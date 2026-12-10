@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "0.2.3",
+      "date": "2026-12-10",
+      "notes": [
+        "The firmware check now runs over the board's existing cloud connection instead of opening a second secure connection, which roughly halves the memory a check needs.",
+        "The firmware card only offers versions newer than the one installed.",
+        "New memory diagnostics in the log show exactly what stays allocated after the cloud connects and after a check."
+      ]
+    },
+    {
       "version": "0.2.2",
       "date": "2026-12-10",
       "notes": [
