@@ -1,21 +1,21 @@
 {
   "name": "Smoker Controller",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32",
       "ota": {
-        "path": "firmware/smoker-controller-0.1.1-generic.ota.bin",
-        "md5": "9d8834e0859787b4ed7317cf80a76e4c",
-        "sha256": "6372825a07f1666c94f42c3a6acad4dc6d01025a3972e49872415ca412aac55b",
-        "summary": "0.1.1: Fixed cook history not uploading to the cloud on some boards: the board now verifies the relay's certificate in a way that fits in its memory, and retries sooner if an upload fails.",
+        "path": "firmware/smoker-controller-0.2.0-generic.ota.bin",
+        "md5": "ee21e0bacfcab06e55b7f223c0b9199b",
+        "sha256": "1b16d22de810a6e9d9c5414ca35119de944c47c691fd95c743c3f327a74d4a65",
+        "summary": "0.2.0: Memory test build: the board now starts its long-running parts first (probe link, app connection), checks for firmware updates after that, and only then connects to the cloud, so cloud uploads get a clean block of memory.",
         "release_url": "https://shammydog-sys.github.io/smoker-firmware/"
       },
       "parts": [
         {
-          "path": "firmware/smoker-controller-0.1.1-generic.factory.bin",
+          "path": "firmware/smoker-controller-0.2.0-generic.factory.bin",
           "offset": 0
         }
       ]

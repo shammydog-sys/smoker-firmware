@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "0.2.0",
+      "date": "2026-12-10",
+      "notes": [
+        "Memory test build: the board now starts its long-running parts first (probe link, app connection), checks for firmware updates after that, and only then connects to the cloud, so cloud uploads get a clean block of memory.",
+        "The board waits for the app to connect (up to 10 minutes after power-on) before it checks for updates.",
+        "Cloud uploads reuse one secure connection instead of opening a new one every 90 seconds.",
+        "New \"Heap Stages\" diagnostic shows the board's memory at each startup step."
+      ]
+    },
+    {
       "version": "0.1.1",
       "date": "2026-12-09",
       "notes": [
