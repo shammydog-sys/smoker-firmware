@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "0.2.1",
+      "date": "2026-12-10",
+      "notes": [
+        "Fixed the firmware card showing \"Check failed\" after a restart on 0.2.0: the board now leaves more memory free for the startup update check and retries it if it fails.",
+        "The cloud connection now waits until the update check has finished and its memory is back in one piece.",
+        "The firmware card shows \"Checking...\" while a check is running.",
+        "New diagnostics (Last Errors, more detail in Heap Stages) to explain any failed check."
+      ]
+    },
+    {
       "version": "0.2.0",
       "date": "2026-12-10",
       "notes": [
