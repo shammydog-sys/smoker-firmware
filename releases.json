@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "version": "0.1.1",
+      "date": "2026-12-09",
+      "notes": [
+        "Fixed cook history not uploading to the cloud on some boards: the board now verifies the relay's certificate in a way that fits in its memory, and retries sooner if an upload fails."
+      ]
+    },
+    {
       "version": "0.1.0",
       "date": "2026-12-09",
       "notes": [

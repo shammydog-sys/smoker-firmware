@@ -1,21 +1,21 @@
 {
   "name": "Smoker Controller",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32",
       "ota": {
-        "path": "firmware/smoker-controller-0.1.0-generic.ota.bin",
-        "md5": "2a5a93f652fc86e7198842cef2e2c506",
-        "sha256": "8512636954b9c1b5e51b05faabd696736208db9b3a017397c52607a786fb3cc7",
-        "summary": "0.1.0: Cook history in the cloud: the board keeps a 30-second log of each cook and uploads it, so History and the charts fill in even when your phone was away or asleep.",
+        "path": "firmware/smoker-controller-0.1.1-generic.ota.bin",
+        "md5": "9d8834e0859787b4ed7317cf80a76e4c",
+        "sha256": "6372825a07f1666c94f42c3a6acad4dc6d01025a3972e49872415ca412aac55b",
+        "summary": "0.1.1: Fixed cook history not uploading to the cloud on some boards: the board now verifies the relay's certificate in a way that fits in its memory, and retries sooner if an upload fails.",
         "release_url": "https://shammydog-sys.github.io/smoker-firmware/"
       },
       "parts": [
         {
-          "path": "firmware/smoker-controller-0.1.0-generic.factory.bin",
+          "path": "firmware/smoker-controller-0.1.1-generic.factory.bin",
           "offset": 0
         }
       ]
