@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "0.2.2",
+      "date": "2026-12-10",
+      "notes": [
+        "Fixed the startup firmware check failing on 0.2.1: updates are now downloaded from the smoker relay, using the same lightweight security certificate as the cloud connection, so the check fits in the board's memory.",
+        "Heap Stages shows the most recent stages again (it went blank when the text got too long).",
+        "Last Errors ignores routine \"flag cleared\" and probe-not-connected messages and keeps more of each real error."
+      ]
+    },
+    {
       "version": "0.2.1",
       "date": "2026-12-10",
       "notes": [
