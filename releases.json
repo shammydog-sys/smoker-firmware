@@ -1,6 +1,16 @@
 {
   "releases": [
     {
+      "version": "0.2.4",
+      "date": "2026-12-10",
+      "notes": [
+        "The cloud connection now stays open with a small keep-alive, and reconnects right away if the relay drops it, so on-demand firmware checks keep working after the board has been running a while.",
+        "The upload task's memory is now set aside at build time, so it no longer splits the free memory the secure connection needs.",
+        "New Restart button.",
+        "The secure connection now sizes its memory to each message instead of reserving the maximum all the time, leaving much more free memory."
+      ]
+    },
+    {
       "version": "0.2.3",
       "date": "2026-12-10",
       "notes": [
